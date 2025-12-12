@@ -1,0 +1,22 @@
+.cuadrado{
+    background-color:aliceblue;
+    height: 400px;
+    width: 400px;
+    position: relative;
+}
+
+.boton{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    color: white;
+    border-radius: 50px;
+    display: flex;
+    justify-content: center;
+    height: 50px;
+    width: 50px;
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+
+}
